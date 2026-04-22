@@ -399,7 +399,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &574879134
 Transform:
   m_ObjectHideFlags: 0
@@ -424,11 +424,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 574879133}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2a26654c309aa734591ef94fe1395874, type: 3}
+  m_Script: {fileID: 11500000, guid: 5f0fefa53067eb145b7e9434b9bead1a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BinarySearchTreeVisualize
+  m_EditorClassIdentifier: Assembly-CSharp::VisualizeTest
   Node: {fileID: 2432672830480089407, guid: ec1bd238fa8724b42a62088d56ac1f8c, type: 3}
   Edge: {fileID: 8137382957609796685, guid: 96ef3074fe1e59844881aa7c4b815b29, type: 3}
+  order: 2
   Count: 10
 --- !u!1 &832575517
 GameObject:

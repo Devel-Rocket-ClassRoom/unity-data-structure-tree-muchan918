@@ -83,7 +83,7 @@ LineRenderer:
   m_MaskInteraction: 0
   m_Positions:
   - {x: 0, y: 0, z: 0}
-  - {x: 0, y: 1, z: 0}
+  - {x: 0, y: 100, z: 0}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 1
@@ -91,8 +91,8 @@ LineRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.4195137
-        value: 0.04324341
+        time: 1
+        value: 1
         inSlope: 0
         outSlope: 0
         tangentMode: 0
